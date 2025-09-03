@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us — WanderWise</title>
+  <meta name="description" content="About the WanderWise travel recommendation demo site."/>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">WanderWise</a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="index.html" data-nav="home">Home</a></li>
+          <li><a href="about.html" data-nav="about">About Us</a></li>
+          <li><a href="contact.html" data-nav="contact">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-title">
+      <h1>About Us</h1>
+      <p class="lead">A minimal, student‑friendly project focused on clean structure and basic JavaScript interactivity.</p>
+    </section>
+
+    <!-- About Us page elements (2 points) -->
+    <section class="card">
+      <h2>Our Mission</h2>
+      <p>
+        Help users quickly explore destinations with simple, clear recommendations. This demo emphasizes
+        accessibility, readability, and straightforward code you can extend.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>How It Works</h2>
+      <ul>
+        <li>JavaScript renders cards for beaches, temples, and country-based picks.</li>
+        <li>Each recommendation shows a title, an image, and a short description.</li>
+        <li>All images are lightweight SVGs bundled locally for reliability.</li>
+      </ul>
+    </section>
+
+    <section class="grid two">
+      <article class="card">
+        <h3>Team</h3>
+        <p>One motivated student building clean pages: Home, About, and Contact.</p>
+      </article>
+      <article class="card">
+        <h3>Values</h3>
+        <ul>
+          <li>Clarity over complexity</li>
+          <li>Small, focused features</li>
+          <li>Respect for the user’s time</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> WanderWise. For learning purposes only.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
